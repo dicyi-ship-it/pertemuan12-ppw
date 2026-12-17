@@ -5,11 +5,11 @@ Latihan menampilkan data MySQL dalam tabel HTML menggunakan PHP dan MySQLi. Buka
 ## Menjalankan di XAMPP Windows
 
 1. Instal Git dan XAMPP. Jalankan **Apache** dan **MySQL** dari XAMPP Control Panel.
-2. Di halaman repositori GitHub, klik **Code → HTTPS** dan salin URL. Buka PowerShell dan ganti `URL_REPOSITORI` dengan URL tersebut.
+2. Buka PowerShell dan jalankan perintah berikut untuk membuat folder `toko` di dalam `htdocs`.
 
    ```powershell
    cd C:\xampp\htdocs
-   git clone URL_REPOSITORI toko
+   git clone https://github.com/dicyi-ship-it/pertemuan12-ppw.git toko
    ```
 
 3. Buka [phpMyAdmin](http://localhost/phpmyadmin/) dan pilih **Import** dari halaman utama. Pilih file `C:\xampp\htdocs\toko\db_toko_kampus.sql`, lalu klik **Import**. File ini membuat database dan mengisi data contoh. Lewati langkah ini jika database `db_toko_kampus` sudah berisi data latihan.
