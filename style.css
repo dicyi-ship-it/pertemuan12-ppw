@@ -1,0 +1,22 @@
+body { margin:0; font:16px/1.5 Arial,sans-serif; color:#203044 }
+header { background:#203b58; color:white; display:flex; align-items:center; gap:18px; padding:12px 20px }
+header strong { margin-right:auto }
+.layout { display:flex; min-height:90vh }
+nav { background:#eef2f6; padding:20px; min-width:160px }
+nav a, nav b { display:block; padding:5px }
+nav b { margin-top:15px }
+a { color:#145895 }
+main { padding:20px; overflow:auto }
+h1 { font-size:24px; margin-top:0 }
+table { border-collapse:collapse; margin-bottom:15px }
+td, th { border:1px solid #ccd5df; padding:7px 12px; text-align:left }
+th { background:#eef2f6 }
+.login { max-width:320px; margin:10vh auto; padding:25px; border:1px solid #ccd5df }
+input { display:block; width:100%; box-sizing:border-box; padding:8px; margin:5px 0 15px }
+button { padding:6px 14px; cursor:pointer }
+@media(max-width:650px) {
+    .layout { display:block }
+    nav { padding:10px }
+    nav a { display:inline-block }
+    nav b { display:none }
+}
